@@ -1,0 +1,642 @@
+# OpenAPI Specification Files for 3GPP 5G Core Network (Release 17)
+
+© 2026, 3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC). All rights reserved.
+
+API version: **March 2026**  
+Release status: **{- Frozen -}**  
+Other releases: [Rel-20 (Open)](https://github.com/rottendev/5G_APIs/tree/REL-20), [Rel-19 (Frozen)](https://github.com/rottendev/5G_APIs/tree/REL-19), [Rel-18 (Frozen)](https://github.com/rottendev/5G_APIs/tree/REL-18), [Rel-16 (Frozen)](https://github.com/rottendev/5G_APIs/tree/REL-16), [Rel-15 (Frozen)](https://github.com/rottendev/5G_APIs/tree/REL-15)
+
+Fork repository: [https://github.com/rottendev/5G_APIs](https://github.com/rottendev/5G_APIs)  
+Original source: [https://forge.3gpp.org/rep/all/5G_APIs](https://forge.3gpp.org/rep/all/5G_APIs)  
+This fork keeps only `.yaml` and `.md` files from the upstream branch snapshot.
+
+The links below point to the OpenAPI YAML files in this GitHub fork:
+
+
+<!-- APIs -->
+<!-- SWAGGER_EDITOR_VERSION = 3.18.0 -->
+
+## NRF (NF Repository Function)
+* NF Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29510_Nnrf_NFManagement.yaml))
+* NF Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29510_Nnrf_NFDiscovery.yaml))
+* Oauth2 Access Token Request
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29510_Nnrf_AccessToken.yaml))
+* Bootstrapping
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29510_Nnrf_Bootstrapping.yaml))
+
+## LMF (Location Management Function)
+* Location
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29572_Nlmf_Location.yaml))
+* Broadcast
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29572_Nlmf_Broadcast.yaml))
+
+## AMF (Access and Mobility Management Function)
+* Communication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_Communication.yaml))
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_EventExposure.yaml))
+* Location
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_Location.yaml))
+* MT (Mobile-Terminated)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_MT.yaml))
+* MBS Communication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_MBSCommunication.yaml))
+* MBS Broadcast
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29518_Namf_MBSBroadcast.yaml))
+
+## SMF (Session Management Function)
+* PDU Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29502_Nsmf_PDUSession.yaml))
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29508_Nsmf_EventExposure.yaml))
+* NIDD (Non-IP Data Delivery)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29542_Nsmf_NIDD.yaml))
+
+## MB-SMF (Multicast/Broadcast Session Management Function)
+* MBS Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29532_Nmbsmf_MBSSession.yaml))
+* MBS TMGI
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29532_Nmbsmf_TMGI.yaml))
+
+## MBSF (Multicast/Broadcast Service Function)
+* MBS User Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29580_Nmbsf_MBSUserService.yaml))
+* MBS User Data Ingest Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29580_Nmbsf_MBSUserDataIngestSession.yaml))
+
+## MBSTF (Multicast/Broadcast Service Transport Function)
+* MBS Distribution Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29581_Nmbstf_DistSession.yaml))
+
+## MB (Multicast/Broadcast) User Services
+* MBS User Service Announcement
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26517_MBSUserServiceAnnouncement.yaml))
+* MBS Object Manifest
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26517_MBSObjectManifest.yaml))
+
+## UDM (Unified Data Management)
+* Subscriber Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_SDM.yaml))
+* UE Context Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_UECM.yaml))
+* UE Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_UEAU.yaml))
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_EE.yaml))
+* Parameter Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_PP.yaml))
+* NIDD (Non-IP Data Delivery) Authorization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_NIDDAU.yaml))
+* MT (Mobile-Terminated)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_MT.yaml))
+* SSAU (Service Specific Authorization)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_SSAU.yaml))
+* RSDS (Report SM Delivery Status)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_RSDS.yaml))
+* UEID (UE Identifier)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29503_Nudm_UEID.yaml))
+
+## UDR (Unified Data Repository)
+* Data Repository
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29504_Nudr_DR.yaml))
+  * Subscription Data
+    ([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29505_Subscription_Data.yaml))
+  * Policy Data
+    ([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29519_Policy_Data.yaml))
+  * Exposure Data
+    ([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29519_Exposure_Data.yaml))
+  * Application Data
+    ([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29519_Application_Data.yaml))
+* Group ID Map
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29504_Nudr_GroupIDmap.yaml))
+
+## UDSF (Unstructured Data Storage Function)
+* Data Repository
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29598_Nudsf_DataRepository.yaml))
+* Timer
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29598_Nudsf_Timer.yaml))
+
+## AUSF (Authentication Server Function)
+* UE Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29509_Nausf_UEAuthentication.yaml))
+* SoR (Steering of Roaming) Protection
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29509_Nausf_SoRProtection.yaml))
+* UPU (UE Parameter Update) Protection
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29509_Nausf_UPUProtection.yaml))
+
+## NSSAAF (Network Slice-Specific and SNPN Authentication and Authorization Function)
+* NSSAA
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29526_Nnssaaf_NSSAA.yaml))
+* AIW
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29526_Nnssaaf_AIW.yaml))
+
+## NSACF (Network Slice Admission Control)
+* NSAC
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29536_Nnsacf_NSAC.yaml))
+* SliceEventExposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29536_Nnsacf_SliceEventExposure.yaml))
+
+## NSSF (Network Slice Selection Function)
+* NSSAI Availability
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29531_Nnssf_NSSAIAvailability.yaml))
+* NS Selection
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29531_Nnssf_NSSelection.yaml))
+
+## SMSF (SMS Function)
+* SM Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29540_Nsmsf_SMService.yaml))
+
+## 5G-EIR (5G Equipment Identity Register)
+* Equipment Identity Check
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29511_N5g-eir_EquipmentIdentityCheck.yaml))
+
+## NEF (Network Exposure Function)
+* Packet Flow Description (PFD) Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29551_Nnef_PFDmanagement.yaml))
+* Session Management (SM) Context
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29541_Nnef_SMContext.yaml))
+* Short Message (SM) Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29541_Nnef_SMService.yaml))
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29591_Nnef_EventExposure.yaml))
+* Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29256_Nnef_Authentication.yaml))
+* EAS Deployment
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29591_Nnef_EASDeployment.yaml))
+
+## PCF (Policy Control Function)
+* Policy Authorization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29514_Npcf_PolicyAuthorization.yaml))
+* Access and Mobility (AM) Policy Authorization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29534_Npcf_AMPolicyAuthorization.yaml))
+* Access and Mobility (AM) Policy Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29507_Npcf_AMPolicyControl.yaml))
+* Session Management (SM) Policy Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29512_Npcf_SMPolicyControl.yaml))
+* Background Data Transfer (BDT) Policy Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29554_Npcf_BDTPolicyControl.yaml))
+* Policy Control Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29523_Npcf_EventExposure.yaml))
+* UE Policy Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29525_Npcf_UEPolicyControl.yaml))
+* Multicast/Broadcast Policy Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29537_Npcf_MBSPolicyControl.yaml))
+* Multicast/Broadcast Policy Authorization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29537_Npcf_MBSPolicyAuthorization.yaml))
+
+## BSF (Binding Support Function)
+* Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29521_Nbsf_Management.yaml))
+
+## NWDAF (Network Data Analytics Function)
+* Events Subscription
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29520_Nnwdaf_EventsSubscription.yaml))
+* Analytics Info
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29520_Nnwdaf_AnalyticsInfo.yaml))
+* Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29520_Nnwdaf_DataManagement.yaml))
+* MLModel Provision
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29520_Nnwdaf_MLModelProvision.yaml))
+
+## UPF (User Plane Function)
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29564_Nupf_EventExposure.yaml))
+
+## HSS (Home Subscriber Server)
+* UE Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29563_Nhss_UEAU.yaml))
+* Subscriber Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29563_Nhss_SDM.yaml))
+* UE Context Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29563_Nhss_UECM.yaml))
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29563_Nhss_EE.yaml))
+* IMS UE Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29562_Nhss_imsUEAU.yaml))
+* IMS Subscriber Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29562_Nhss_imsSDM.yaml))
+* IMS UE Context Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29562_Nhss_imsUECM.yaml))
+* GBA Subscriber Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29562_Nhss_gbaSDM.yaml))
+* GBA UE Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29562_Nhss_gbaUEAU.yaml))
+
+## GBA BSF (GBA Bootstrapping Server Function)
+* GBA Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29309_Nbsp_GBA.yaml))
+
+## SOR-AF (Steering of Roaming Application Function)
+* Steering of Roaming
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29550_Nsoraf_SOR.yaml))
+
+## SP-AF (Secured Packet Application Function)
+* Secured Packet
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29544_Nspaf_SecuredPacket.yaml))
+
+## AF (Application Function)
+* Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29517_Naf_EventExposure.yaml))
+* ProSe
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29557_Naf_ProSe.yaml))
+* Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29255_Naf_Authentication.yaml))
+
+## CHF (Charging Function)
+* Spending Limit Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29594_Nchf_SpendingLimitControl.yaml))
+* Converged Charging
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS32291_Nchf_ConvergedCharging.yaml))
+* Offline-Only Charging
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS32291_Nchf_OfflineOnlyCharging.yaml))
+
+## Common Data Types
+* Common Data
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29571_CommonData.yaml))
+
+## SEPP N32 APIs
+* Handshake (N32-c)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29573_N32_Handshake.yaml))
+* Forwarding (N32-f)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29573_JOSEProtectedMessageForwarding.yaml))
+* Telescopic FQDN Mapping
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29573_SeppTelescopicFqdnMapping.yaml))
+
+## UCMF (UE Radio Capability Management Function)
+* UE Radio Capability Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29673_Nucmf_UERCM.yaml))
+* Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29675_Nucmf_Provisioning.yaml))
+
+## MNPF (Mobile Number Portability Function)
+* Number Portability Status
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29578_Nmnpf_NPStatus.yaml))
+
+## GMLC (Gateway Mobile Location Center)
+* Location
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29515_Ngmlc_Location.yaml))
+
+## EASDF (Edge Application Server Discovery Function)
+* DNS Context
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29556_Neasdf_DNSContext.yaml))
+* Baseline DNS Pattern
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29556_Neasdf_BaselineDNSPattern.yaml))
+
+## AAnF (AKMA Anchor Function)
+* AKMA Anchor Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29535_Naanf_AKMA.yaml))
+
+## 5G DDNMF (Inter-5G Direct Discovery Name Management Function)
+* Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29555_N5g-ddnmf_Discovery.yaml))
+
+## TSCTSF (Time Sensitive Communication and Time Synchronization Function)
+* Time Synchronization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29565_Ntsctsf_TimeSynchronization.yaml))
+* QoS and TSC Assistance
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29565_Ntsctsf_QoSandTSCAssistance.yaml))
+* ASTI
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29565_Ntsctsf_ASTI.yaml))
+
+## ADRF (Analytics Data Repository Function)
+* Data Management 
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29575_Nadrf_DataManagement.yaml))
+
+## MFAF (Messaging Framework Adaptor Function)
+* 3GPP DCCF Adaptor (3DA) Data Management 
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29576_Nmfaf_3daDataManagement.yaml))
+* 3GPP Consumer Adaptor (3CA) Data Management 
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29576_Nmfaf_3caDataManagement.yaml))
+
+## Data Collection Application Function
+* Common Data Types
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26532_CommonData.yaml))
+* Application Service Provider provisioning (R1)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26532_Ndcaf_DataReportingProvisioning.yaml))
+* Data collection client configuration and reporting (R2, R3, R4)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26532_Ndcaf_DataReporting.yaml))
+
+## Data Collection Coordination Function (DCCF)
+* Data Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29574_Ndccf_DataManagement.yaml))
+* Context Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29574_Ndccf_ContextManagement.yaml))
+
+## IP-SM-GW (IP Short Message Gateway)
+* SM Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29577_Nipsmgw_SMService.yaml))
+
+## SMS Router
+* SM Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29577_Nrouter_SMService.yaml))
+
+## SMS-IWMSC (Interworking MSC for Short Message Service)
+* SM Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29579_Niwmsc_SMService.yaml))
+
+## PKMF (ProSe Key Management Service)
+* Key Request Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29559_Npkmf_PKMFKeyRequest.yaml))
+* Resolve Remote User Id
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29559_Npkmf_UserId.yaml))
+* Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29559_Npkmf_Discovery.yaml))
+
+## PANF (ProSe Anchor Function)
+* Prose Key Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29553_Npanf_ProseKey.yaml))
+* Resolve Remote User Id
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29553_Npanf_ResolveRemoteUserId.yaml))
+
+# Northbound and Application Layer APIs
+## CAPIF (Common API Framework)
+* Discover Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Discover_Service_API.yaml))
+* Publish Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Publish_Service_API.yaml))
+* Events
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Events_API.yaml))
+* API Invoker Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_API_Invoker_Management_API.yaml))
+* Security
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Security_API.yaml))
+* Access Control Policy
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Access_Control_Policy_API.yaml))
+* Logging API Invocation
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Logging_API_Invocation_API.yaml))
+* Auditing
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Auditing_API.yaml))
+* AEF Authentication
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_AEF_Security_API.yaml))
+* API Provider Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_API_Provider_Management_API.yaml))
+* Routing Information
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29222_CAPIF_Routing_Info_API.yaml))
+
+## SCEF (Service Capability Exposure Function)
+>**Note:**
+These APIs are not part of the 5G Core Network; these APIs are exposed by the 4G SCEF to the SCS/AS
+* Event Monitoring
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_MonitoringEvent.yaml))
+* Resource Management of Background Data Transfer (BDT)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_ResourceManagementOfBdt.yaml))
+* Chargeable Party
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_ChargeableParty.yaml))
+* Non-IP Data Delivery (NIDD)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_NIDD.yaml))
+* Device Triggering
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_DeviceTriggering.yaml))
+* Group Message Delivery via MBMS by MB2
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_GMDviaMBMSbyMB2.yaml))
+* Group Message Delivery via MBMS by xMB
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_GMDviaMBMSbyxMB.yaml))
+* Network Status Reporting
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_ReportingNetworkStatus.yaml))
+* Communication Patterns (CP) Parameters Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_CpProvisioning.yaml))
+* Packet Flow Description (PFD) Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_PfdManagement.yaml))
+* Enhanced Coverage Restriction Control
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_ECRControl.yaml))
+* Network Parameter Configuration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_NpConfiguration.yaml))
+* Application Server (AS) Session with QoS
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_AsSessionWithQoS.yaml))
+* MSISDN-less Mobile-Originated SMS
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_MsisdnLessMoSms.yaml))
+* RACS (Radio Capability Signaling) Parameter Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_RacsParameterProvisioning.yaml))
+* Common Data
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29122_CommonData.yaml))
+
+## NEF (Network Exposure Function)
+* Traffic Influence
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_TrafficInfluence.yaml))
+* NIDD (Non-IP Data Delivery) Configuration Trigger
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_NIDDConfigurationTrigger.yaml))
+* 5G LAN Parameter Provision
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_5GLANParameterProvision.yaml))
+* Applying BDT Policy
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_ApplyingBdtPolicy.yaml))
+* IPTV Configuration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_IPTVConfiguration.yaml))
+* Analytics Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_AnalyticsExposure.yaml))
+* LPI (Location Privacy Indicator) Parameter Provision
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_LpiParameterProvision.yaml))
+* Service Parameter
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_ServiceParameter.yaml))
+* ACS Parameter Provision
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_ACSParameterProvision.yaml))
+* MO LCS Notify
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MoLcsNotify.yaml))
+* AKMA
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_AKMA.yaml))
+* Time Sync Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_TimeSyncExposure.yaml))
+* ECS Address Provision
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_EcsAddressProvision.yaml))
+* AM Policy Authorization
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_AMPolicyAuthorization.yaml))
+* AM Influence
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_AMInfluence.yaml))
+* MBS TMGI
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MBSTMGI.yaml))
+* MBS Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MBSSession.yaml))
+* EAS Deployment
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_EASDeployment.yaml))
+* ASTI
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_ASTI.yaml))
+* Data Reporting
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_DataReporting.yaml))
+* Data Reporing Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_DataReportingProvisioning.yaml))
+* UE Identifier
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_UEId.yaml))
+* MBS User Data Ingest Session
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MBSUserDataIngestSession.yaml))
+* MBS User Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MBSUserService.yaml))
+* Media Streaming Event Exposure
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29522_MSEventExposure.yaml))
+
+
+## VAE (V2X Application Enabler)
+* V2X Message Delivery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_MessageDelivery.yaml))
+* File Distribution
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_FileDistribution.yaml))
+* Application Requirement
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_ApplicationRequirement.yaml))
+* Dynamic Group
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_DynamicGroup.yaml))
+* Service Continuity
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_ServiceContinuity.yaml))
+* HD Map Dynamic Information
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_HDMapDynamicInfo.yaml))
+* Session Oriented Service
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_SessionOrientedService.yaml))
+* V2V Config Requirement
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_V2VConfigRequirement.yaml))
+* PC5 Provisioning Requirement
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29486_VAE_PC5ProvisioningRequirement.yaml))
+
+## SEAL (Service Enabler Architecture Layer)
+* Network Resource Adaptation
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_NetworkResourceAdaptation.yaml))
+* Network Resource Monitoring
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_NetworkResourceMonitoring.yaml))
+* Network Slice Adaptation
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_NetworkSliceAdaptation.yaml))
+* User Profile Retrieval
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_UserProfileRetrieval.yaml))
+* Events
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_Events.yaml))
+* Group Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_GroupManagement.yaml))
+* Location Reporting
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_LocationReporting.yaml))
+* Location Area Information Retrieval
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_LocationAreaInfoRetrieval.yaml))
+* Key Information Retrieval
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29549_SS_KeyInfoRetrieval.yaml))
+
+## EDGEAPP (Enabling Edge Applications)
+* EAS Registration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_EASRegistration.yaml))
+* UE Location
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_UELocation.yaml))
+* UE Identifier
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_UEIdentifier.yaml))
+* Application Client Information
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_AppClientInformation.yaml))
+* ACR Management Event
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_ACRManagementEvent.yaml))
+* Session with QoS
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_SessionWithQoS.yaml))
+* EEC Context Relocation
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_EECContextRelocation.yaml))
+* EEL Managed ACR
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_EELManagedACR.yaml))
+* ACR Status Update
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eees_ACRStatusUpdate.yaml))
+* EES Registration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eecs_EESRegistration.yaml))
+* Target EES Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29558_Eecs_TargetEESDiscovery.yaml))
+* EEC Registration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS24558_Eees_EECRegistration.yaml))
+* ECS Service Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS24558_Eecs_ServiceProvisioning.yaml))
+* EAS Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS24558_Eees_EASDiscovery.yaml))
+* EES ACR Events
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS24558_Eees_ACREvents.yaml))
+* EES App Context Relocation
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS24558_Eees_AppContextRelocation.yaml))
+
+## UAS Application Enabler (UAE) Server
+* C2 Operation Mode Management
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29257_UAE_C2OperationModeManagement.yaml))
+* Real-time UAV Status
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29257_UAE_RealtimeUAVStatus.yaml))
+
+## 5GMARCH (Enabling MSGin5G Service)
+* AS Registration
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29538_MSGS_ASRegistration.yaml))
+* MSGin5G Server Message Delivery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29538_MSGS_MSGDelivery.yaml))
+* L3G Message Delivery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29538_MSGG_L3GDelivery.yaml))
+* N3G Message Delivery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS29538_MSGG_N3GDelivery.yaml))
+
+# 5G Media Streaming (5GMS) TS 26.512
+>**Note:**
+The APIs at reference points M1 and M5 are exposed by the 5GMS AF.
+* Common Data Types
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_CommonData.yaml))
+
+## Provisioning (M1)
+* Provisioning Sessions
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ProvisioningSessions.yaml))
+* Server Certificates Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ServerCertificatesProvisioning.yaml))
+* Content Preparation Templates Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ContentPreparationTemplatesProvisioning.yaml))
+* Content Protocols Discovery
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ContentProtocolsDiscovery.yaml))
+* Content Hosting Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ContentHostingProvisioning.yaml))
+* Consumption Reporting Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_ConsumptionReportingProvisioning.yaml))
+* Metrics Reporting Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_MetricsReportingProvisioning.yaml))
+* Policy Templates Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_PolicyTemplatesProvisioning.yaml))
+* Edge Resources Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_EdgeResourcesProvisioning.yaml))
+* Event Data Processing Provisioning
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M1_EventDataProcessingProvisioning.yaml))
+
+## Media Session Handling (M5)
+* Service Access Information
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M5_ServiceAccessInformation.yaml))
+* Consumption Reporting
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M5_ConsumptionReporting.yaml))
+* Metrics Reporting
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M5_MetricsReporting.yaml))
+* Dynamic Policies
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M5_DynamicPolicies.yaml))
+* Network Assistance
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_M5_NetworkAssistance.yaml))
+
+## Data Reporting
+* 5GMS AS (R4)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS26512_R4_DataReporting.yaml))
+
+# 3GPP SA5 models and MnS OpenAPI definitions
+## Network Resource Models (NRM)
+* Generic NRM (TS 28.623)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28623_GenericNrm.yaml))
+* Common NRM definitions (TS 28.623)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28623_ComDefs.yaml))
+* NR NRM (TS 28.541)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28541_NrNrm.yaml))
+* 5GC NRM (TS 28.541)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28541_5GcNrm.yaml))
+* Slice NRM (TS 28.541)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28541_SliceNrm.yaml))
+* Communication Service Assurance NRM (TS 28.536)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28536_CoslaNrm.yaml))
+* MDA NRM (TS 28.104)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28104_MdaNrm.yaml))
+* MDA Report NRM (TS 28.104)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28104_MdaReport.yaml))
+* AI/ML NRM (TS 28.105)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28105_AiMlNrm.yaml))
+* Intent NRM (TS 28.312)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28312_IntentNrm.yaml))
+* Intent Expectations (TS 28.312)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28312_IntentExpectations.yaml))
+* Edge NRM (TS 28.538)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28538_EdgeNrm.yaml))
+
+## Management Services (MnS)
+* Provisioning MnS (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_ProvMnS.yaml))
+* Fault Supervision MnS (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_FaultMnS.yaml))
+* Performance Measurement Job Control MnS (28.550)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28550_PerfMeasJobCtrlMnS.yaml))
+* File Data Reporting MnS (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_FileDataReportingMnS.yaml))
+* Performance Threshold Monitoring MnS (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_PerfMnS.yaml))
+* Heartbeat Notifications (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_HeartbeatNtf.yaml))
+* Streaming Data Reporting MnS (TS 28.532)
+([Source](https://github.com/rottendev/5G_APIs/blob/REL-17/TS28532_StreamingDataMnS.yaml))
